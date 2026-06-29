@@ -1,2 +1,2 @@
-# Server-Os-ris
+# Server-Osiris
 minezonn
